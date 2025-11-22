@@ -1,0 +1,16 @@
+{
+  "name": "louisa-floflo-bot",
+  "version": "4.0.0",
+  "description": "Louisa Chastity Bot for Floflo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.23.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
